@@ -1,5 +1,23 @@
 [
   {
+    "id": "W7241653124",
+    "doi": "https://doi.org/10.1016/j.cognition.2026.106794",
+    "title_en": "Pitch and rhythm covary in discreteness across human communication systems",
+    "title_ja": "音楽と音声の連続体を決めるピッチとリズムの関係",
+    "authors": [
+      "Elizabeth Phillips",
+      "Jessica Yang",
+      "Steven Brown"
+    ],
+    "venue": "Cognition",
+    "published": "2026-11-30",
+    "topic": "Neuroscience and Music Perception",
+    "summary_ja": "音声と音楽の多様な音響サンプルを対象に、音高の離散性と時間的リズムの規則性がどのように連動しているかを新しい計算手法を用いて調査した。その結果、リズムの規則性と音高の離散性の間には有意な正の相関があり、両者は共に変動することがわかった。ただし、本研究は既存の音響コーパスを用いた分析に基づくものであり、文化的な多様性や因果関係の断定には限界がある。",
+    "why_ja": "この知見は、人間の音声や音楽がどのような音響的特徴によって区別され進化してきたかを理解する上で役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-01"
+  },
+  {
     "id": "W7209329578",
     "doi": "https://doi.org/10.1177/01461672261504139",
     "title_en": "Registered Report: Does the Relationship Between Intellectual Humility and Argument Quality Sensitivity Depend on Motivation and Cognitive Capacity?",
