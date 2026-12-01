@@ -5616,5 +5616,29 @@
     "confidence": "high",
     "drafted_at": "2026-11-28",
     "published_at": "2026-11-28"
+  },
+  {
+    "id": "W7241653124",
+    "doi": "https://doi.org/10.1016/j.cognition.2026.106794",
+    "title_en": "Pitch and rhythm covary in discreteness across human communication systems",
+    "authors": [
+      "Elizabeth Phillips",
+      "Jessica Yang",
+      "Steven Brown"
+    ],
+    "venue": "Cognition",
+    "published": "2026-11-30",
+    "topic": "Neuroscience and Music Perception",
+    "oa_status": "hybrid",
+    "abstract_en": "Much music is based not only on an organization of pitch into scales, but on an organization of time into rhythmic patterns of recurring beats, as seen in a march or waltz rhythm. Music's organization of both pitch and time contrasts with that of speech, where the time-intervals between syllabic onsets tend to be irregular, as are the pitch-intervals between successive vowels. In the present study, we developed a new computational method for measuring the \"rhythmicality\" (or timing discreteness) of an acoustic sample and applied it to three cross-cultural corpora of speech, song, and/or instrumental music (n = 580 samples). We compared the results to a similar computational analysis of the \"scaledness\" (or pitch discreteness) of the same samples. The results revealed a significant positive correlation between rhythmicality and scaledness across the corpora, with speech being lowest in both dimensions, instrumental music being highest in both dimensions, and song being intermediate. There was much more overlap between music and speech in rhythmicality than in scaledness, thus making scales, rather than rhythm, the most significant factor in distinguishing music from speech. These results reveal that the speech-music continuum - spanning from speaking to chanting to melodious singing to instrumental music - is defined jointly by scaledness and rhythmicality, where these two dimensions tend to covary. We discuss possible mechanistic and evolutionary explanations for this covariation.",
+    "title_ja": "音楽と音声の連続体を決めるピッチとリズムの関係",
+    "summary_ja": "音声と音楽の多様な音響サンプルを対象に、音高の離散性と時間的リズムの規則性がどのように連動しているかを新しい計算手法を用いて調査した。その結果、リズムの規則性と音高の離散性の間には有意な正の相関があり、両者は共に変動することがわかった。ただし、本研究は既存の音響コーパスを用いた分析に基づくものであり、文化的な多様性や因果関係の断定には限界がある。",
+    "why_ja": "この知見は、人間の音声や音楽がどのような音響的特徴によって区別され進化してきたかを理解する上で役立ちます。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-01",
+    "confidence": "high",
+    "drafted_at": "2026-12-01",
+    "published_at": "2026-12-01"
   }
 ]
