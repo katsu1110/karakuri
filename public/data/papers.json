@@ -1,5 +1,21 @@
 [
   {
+    "id": "W7241585736",
+    "doi": "https://doi.org/10.1037/rev0000660",
+    "title_en": "Standard dyadic data contain only between-dyad effects.",
+    "title_ja": "双子やカップル等の二者間データ分析における根本的課題と提言",
+    "authors": [
+      "Richard E. Mattson"
+    ],
+    "venue": "Psychological Review",
+    "published": "2026-11-30",
+    "topic": "Attachment and Relationship Dynamics",
+    "summary_ja": "従来の双子やカップルを対象とした相互依存モデルによる個人レベルの効果推定が統計的に妥当であるかを検証した。その結果、標準的な二者間データには個人内で独立した変動の自由度が不足しており、得られる差異はペア間の関係性を示すものに留まることがわかった。本研究は方法論上の警鐘と代替アプローチの提案に留まっており、実際の人間関係データを用いた実証的な限界や特定集団への偏りについてはさらなる検証が必要である。",
+    "why_ja": "この知見は、人間関係や夫婦関係に関する心理学的研究データを解釈・分析する際、誤った個人レベルの因果結論を導かないための方法論的見直しに役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-02"
+  },
+  {
     "id": "W7241653124",
     "doi": "https://doi.org/10.1016/j.cognition.2026.106794",
     "title_en": "Pitch and rhythm covary in discreteness across human communication systems",
