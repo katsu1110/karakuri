@@ -1,5 +1,45 @@
 [
   {
+    "id": "W7134930775",
+    "doi": "https://doi.org/10.1016/j.cognition.2026.106795",
+    "title_en": "Similar phonemes carry higher functional load: Cross-linguistic evidence for gradient contrast maintenance",
+    "title_ja": "音素の類似度と機能的負荷の関係を解明",
+    "authors": [
+      "Julien Eychenne"
+    ],
+    "venue": "Cognition",
+    "published": "2026-12-02",
+    "topic": "Phonetics and Phonology Research",
+    "summary_ja": "音声の類似度と機能的負荷の関係性について4つの仮説を検証した。16言語の6000以上の音素対を分析した結果、子音では類似度が高いほど機能的負荷が増加するというグラデーション的な関係が確認された。ただし、母音では言語ごとに結果が異なり、研究対象は辞書データ等に基づくため実際の会話データへの一般化には限界がある。",
+    "why_ja": "この知見は、言語学習や音声認識システムの設計において、音の聞き分けやすさや効率的な音声の構造を理解するのに役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-03"
+  },
+  {
+    "id": "W7242212633",
+    "doi": "https://doi.org/10.1073/pnas.2622485123",
+    "title_en": "Unique neurochemical and electrophysiological correlates of visual working memory",
+    "title_ja": "視覚ワーキングメモリの容量と脳内神経化学物質GABAの関係解明",
+    "authors": [
+      "Alvin P.H. Wong",
+      "Shane E. Ehrhardt",
+      "Reuben Rideaux",
+      "Małgorzata Marjańska",
+      "Dinesh Kumar Deelchand",
+      "Amaya J. Fox",
+      "Natasha L. Matthews",
+      "Hannah L. Filmer",
+      "Paul Edmund Dux"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-02",
+    "topic": "Cognitive Abilities and Testing",
+    "summary_ja": "脳内の神経化学物質GABAの濃度と視覚ワーキングメモリの個人差との関係を調べた。右頭頂間溝のGABA濃度が複数の課題におけるワーキングメモリ容量を予測することがわかった。ただし、健康な若年成人を対象とした相関関係であり、因果関係や他の集団への一般化には限界がある。",
+    "why_ja": "この知見は、学習能力や認知機能の個人差の背景にある脳の仕組みを理解し、認知トレーニングや神経学的疾患の支援策を検討する際に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-03"
+  },
+  {
     "id": "W7241585736",
     "doi": "https://doi.org/10.1037/rev0000660",
     "title_en": "Standard dyadic data contain only between-dyad effects.",
