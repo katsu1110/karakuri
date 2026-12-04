@@ -1,5 +1,63 @@
 [
   {
+    "id": "W4413941568",
+    "doi": "https://doi.org/10.1037/pspp0000622",
+    "title_en": "Of break-ups and new beginnings: Subjective event perceptions in adult attachment dynamics during relationship transitions.",
+    "title_ja": "恋愛関係の変化が愛着スタイルに与える影響とそのメカニズム",
+    "authors": [
+      "Alex Christoph Traut",
+      "Fabian Gander",
+      "Rebekka Weidmann",
+      "William J. Chopik",
+      "Alexander Grob"
+    ],
+    "venue": "Journal of Personality and Social Psychology",
+    "published": "2026-12-03",
+    "topic": "Attachment and Relationship Dynamics",
+    "summary_ja": "交際の開始や破局という対人関係の転換点が、個人の愛着不安や愛着回避の変化をどのように予測するかを縦断調査で調べた。分析の結果、パートナーシップの開始や解消に伴って愛着不安や回避のレベルが変動し、新たな社会的役割に適応することが示された。ただし、サンプルは18歳から40歳の女性が多めの参加者に偏っており、主観的なイベント認識の調整効果は限定的であったため、結果の一般化には注意が必要である。",
+    "why_ja": "この知見は、失恋や新しい恋の始まりといった人生の転換期において、自身の対人関係パターンや不安がどのように揺れ動くかを理解し、心の準備や対人関係の調整に役立てることができます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-04"
+  },
+  {
+    "id": "W4415929038",
+    "doi": "https://doi.org/10.1037/pspp0000625",
+    "title_en": "Stability and change of social and emotional loneliness across the lifespan: Evidence from two large-scale longitudinal studies.",
+    "title_ja": "社会的・情緒的孤独感の生涯にわたる変化と安定性の解明",
+    "authors": [
+      "Anne Neuber",
+      "Naemi D. Brandt",
+      "Susanne Buecker"
+    ],
+    "venue": "Journal of Personality and Social Psychology",
+    "published": "2026-12-03",
+    "topic": "Personality Traits and Psychology",
+    "summary_ja": "成人期における社会的孤独感と情緒的孤独感の軌跡や安定性を、オランダとドイツの大規模縦断データを用いて調べた。その結果、両者の発達的軌跡には年齢による違いがなく、個人内での順位の安定性は低から中程度であることがわかった。ただし、調査対象がオランダとドイツのサンプルに限定されているため、他の文化圏や国にそのまま一般化できるかには限界がある。",
+    "why_ja": "この知見は、ライフイベントや状況によって変動しやすい孤独感に対して、年齢層に応じた適切な支援や介入アプローチを検討する際に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-04"
+  },
+  {
+    "id": "W7215702662",
+    "doi": "https://doi.org/10.1037/pspa0000504",
+    "title_en": "Sharing experiences that involve proximal versus distal senses: Implications for social closeness.",
+    "title_ja": "触覚などの近接感覚の共有が人と人との心理的距離を縮める仕組み",
+    "authors": [
+      "Ayelet Hatzek",
+      "Ravit Nussinson",
+      "Ben Peled",
+      "Ori Levit-Mor",
+      "Nira Liberman"
+    ],
+    "venue": "Journal of Personality and Social Psychology",
+    "published": "2026-12-03",
+    "topic": "Embodied and Extended Cognition",
+    "summary_ja": "視覚などの遠隔感覚と触覚や味覚などの近接感覚を共有することが社会的親密さに与える影響を調査した。近接感覚を用いた経験の共有は、遠隔感覚に比べて人々により強い社会的親密さをもたらし、親密な関係の相手と共有されやすいことがわかった。ただし、調査は西欧文化圏の参加者のみを対象としており、実際の経験を扱った研究では女性のみのサンプルに偏るなどの限界がある。",
+    "why_ja": "この知見は、デートやチームビルディングなどにおいて、触れる体験や味覚を共有することが人間関係を深めるために役立つことを示唆している。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-04"
+  },
+  {
     "id": "W7134930775",
     "doi": "https://doi.org/10.1016/j.cognition.2026.106795",
     "title_en": "Similar phonemes carry higher functional load: Cross-linguistic evidence for gradient contrast maintenance",
