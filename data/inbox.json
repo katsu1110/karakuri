@@ -5790,5 +5790,29 @@
     "confidence": "high",
     "drafted_at": "2026-12-04",
     "published_at": "2026-12-04"
+  },
+  {
+    "id": "W7242485344",
+    "doi": "https://doi.org/10.1037/pspa0000502",
+    "title_en": "Disclosing shortcomings in morality, sociability, and competence: Differing effects on trust.",
+    "authors": [
+      "Annabelle R. Roberts",
+      "Justin Frederick Landy",
+      "Emma Edelman Levine"
+    ],
+    "venue": "Journal of Personality and Social Psychology",
+    "published": "2026-12-03",
+    "topic": "Personality Traits and Psychology",
+    "oa_status": "closed",
+    "abstract_en": "Self-disclosure, including the disclosure of negative information, is widely thought to improve interpersonal relationships. Yet existing research fails to consider that disclosures in different domains may have different consequences. Across nine studies (N = 4,101), we compare the disclosure of morality (e.g., dishonest, unfair), competence (e.g., unintelligent, incapable), and sociability flaws (e.g., cold, introverted). We found that morality disclosures reduce both feelings of affective trust and trust decisions, relative to competence and sociability disclosures (Studies 1-4). Although competence and sociability disclosures increase trust relative to refusing to disclose, morality disclosures do not (Studies 5 and 6). These effects are mediated by the belief that people with moral flaws have fewer positive intentions toward others. Furthermore, the negative signal associated with moral flaws offsets the positive effects of choosing to disclose the flaw (Study 7). However, moral disclosures are no longer penalized when the immoral act helps the participant (Study 8) or when the participant also discloses a moral flaw (Study 9). These results qualify prior research about the benefits of self-disclosure and provide new insights into the consequences of sharing personal information with others. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+    "title_ja": "自分の欠点を打ち明けるとき、道徳的な欠点は信頼を大きく損なう",
+    "summary_ja": "自己開示する欠点の領域（道徳性・能力・社交性）によって、他者からの信頼にどのような違いが生じるかを9つの研究（計4,101人）で調べた。その結果、能力や社交性の欠点を開示すると信頼が高まる一方、道徳的な欠点を開示すると信頼が大きく低下することがわかった。ただし、不道徳な行為が自分自身の利益になった場合や、相手も道徳的な欠点を同時に開示している場合は、このペナルティが軽減される条件付きの効果である点に注意が必要である。",
+    "why_ja": "ビジネスやプライベートで自己開示をする際、どのような内容を打ち明けるべきかを判断し、意図せぬ信頼の失墜を防ぐために役立つ。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-05",
+    "confidence": "high",
+    "drafted_at": "2026-12-05",
+    "published_at": "2026-12-05"
   }
 ]
