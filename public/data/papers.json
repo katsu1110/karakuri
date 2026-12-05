@@ -1,5 +1,23 @@
 [
   {
+    "id": "W7242485344",
+    "doi": "https://doi.org/10.1037/pspa0000502",
+    "title_en": "Disclosing shortcomings in morality, sociability, and competence: Differing effects on trust.",
+    "title_ja": "自分の欠点を打ち明けるとき、道徳的な欠点は信頼を大きく損なう",
+    "authors": [
+      "Annabelle R. Roberts",
+      "Justin Frederick Landy",
+      "Emma Edelman Levine"
+    ],
+    "venue": "Journal of Personality and Social Psychology",
+    "published": "2026-12-03",
+    "topic": "Personality Traits and Psychology",
+    "summary_ja": "自己開示する欠点の領域（道徳性・能力・社交性）によって、他者からの信頼にどのような違いが生じるかを9つの研究（計4,101人）で調べた。その結果、能力や社交性の欠点を開示すると信頼が高まる一方、道徳的な欠点を開示すると信頼が大きく低下することがわかった。ただし、不道徳な行為が自分自身の利益になった場合や、相手も道徳的な欠点を同時に開示している場合は、このペナルティが軽減される条件付きの効果である点に注意が必要である。",
+    "why_ja": "ビジネスやプライベートで自己開示をする際、どのような内容を打ち明けるべきかを判断し、意図せぬ信頼の失墜を防ぐために役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-05"
+  },
+  {
     "id": "W4413941568",
     "doi": "https://doi.org/10.1037/pspp0000622",
     "title_en": "Of break-ups and new beginnings: Subjective event perceptions in adult attachment dynamics during relationship transitions.",
