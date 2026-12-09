@@ -1,5 +1,105 @@
 [
   {
+    "id": "W4413133181",
+    "doi": "https://doi.org/10.1093/pnasnexus/pgag424",
+    "title_en": "A computational approach to disentangling the triggers of curiosity in children and adults",
+    "title_ja": "子どもの好奇心を刺激する要因の解明",
+    "authors": [
+      "Emily G. Liquin",
+      "Frederick Callaway",
+      "Casey Lewry",
+      "Tania Lombrozo"
+    ],
+    "venue": "PNAS Nexus",
+    "published": "2026-12-07",
+    "topic": "Psychological and Educational Research Studies",
+    "summary_ja": "本研究は、どのような状況が子どもの好奇心を惹きつけるのか、その要因を解明することを目的としました。その結果、子どもたちは広範囲な学習目標よりも、目の前の対象に関する局所的な学習機会に強く反応することが明らかになりました。ただし、本研究のサンプルや特定の状況における制約から、結果がすべての年齢層や文脈にそのまま一般化できるとは限りません。",
+    "why_ja": "この知見は、教育現場や家庭で子どもの興味を引き出し、効率的な学習を促す環境をデザインする際に役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-09"
+  },
+  {
+    "id": "W4415269174",
+    "doi": "https://doi.org/10.1037/xge0002033",
+    "title_en": "Causality and active engagement shape memory for a real-life dynamic social experience.",
+    "title_ja": "因果関係と積極的な関与が日常的な記憶の構造に与える影響",
+    "authors": [
+      "Wangjing Yu",
+      "Benjamin Silver",
+      "Kevin N. Ochsner",
+      "Lila Davachi"
+    ],
+    "venue": "Journal of Experimental Psychology General",
+    "published": "2026-12-07",
+    "topic": "Memory Processes and Influences",
+    "summary_ja": "本研究では、バーチャル脱出ゲームを用いた友人との共同体験において、因果関係と積極的な関与が記憶の時間的構造に与える影響を調べた。その結果、因果関係のある出来事は実際の間隔に関わらず時間的に近く記憶され、その傾向は時間経過とともに強まることがわかった。ただし、本研究は特定のゲーム環境における実験室的な知見であり、実際の多様な社会生活全般にそのまま一般化できるかは慎重な検討が必要である。",
+    "why_ja": "この知見は、教育やプレゼンにおいて情報を因果関係で結びつけて提示したり、学習者が積極的に参加する仕組みを作ったりすることで、記憶の定着と統合を効果的に高める場面で役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-09"
+  },
+  {
+    "id": "W7130828550",
+    "doi": "https://doi.org/10.1073/pnas.2538046123",
+    "title_en": "Bottom–up and generative computations uniquely explain neural responses across distinct social brain regions",
+    "title_ja": "社会的脳領域の神経活動を説明するボトムアップと生成計算モデル",
+    "authors": [
+      "Manasi Malik",
+      "Minjae Kim",
+      "Tianmin Shu",
+      "Shari Liu",
+      "Leyla Işık"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-07",
+    "topic": "Action Observation and Synchronization",
+    "summary_ja": "視覚的入力から社会的相互作用を評価する脳領域の階層的情報処理モデルを検証するため、fMRIを用いて神経応答を調査した。その結果、ボトムアップ型のGNNモデルと逆計画モデルの双方が、社会的知覚領域とメンタライジング領域の双方の神経応答を説明することが明らかになった。ただし、本研究はアニメーション動画を用いた実験結果に基づいており、実際の複雑な対人場面への一般化には限界がある。",
+    "why_ja": "この知見は、AIや認知モデルを用いて人間の複雑な社会的認知や脳内メカニズムを理解し、コミュニケーション支援技術を開発する際に役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-09"
+  },
+  {
+    "id": "W7139910945",
+    "doi": "https://doi.org/10.1073/pnas.2538054123",
+    "title_en": "Agency boosts sensitivity to social interactions through active information seeking",
+    "title_ja": "能動的な関与が社会的相互作用の検出感度を高める仕組み",
+    "authors": [
+      "Qi Liang",
+      "Zishan Su",
+      "Rekha S. Varrier",
+      "Eshin Jolly",
+      "Emily S. Finn"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-07",
+    "topic": "Action Observation and Synchronization",
+    "summary_ja": "本研究では、人が他者との相互作用を能動的に観察する場合と受動的に観察する場合とで、感度にどのような違いが生じるかを調べました。その結果、マウスで自分の位置を操作して能動的に参加した方が、社会的相互作用を検出する感度が高まり、情報収集と証拠蓄積のスピードが速くなることがわかりました。ただし、本研究はドットを使った単純な視覚刺激を用いた実験室での知見であり、実際の複雑な対人場面や多様な文化背景を持つ集団にそのまま一般化できるかは慎重な検討が必要です。",
+    "why_ja": "この知見は、コミュニケーションやチームワークにおいて、ただ話を聞くだけでなく自ら積極的に関与することが他者の意図や状況の理解を早めるヒントになります。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-09"
+  },
+  {
+    "id": "W7147710606",
+    "doi": "https://doi.org/10.1073/pnas.2538058123",
+    "title_en": "People integrate physical simulation in social perception: A computational model",
+    "title_ja": "物理シミュレーションと心理推論による人間の社会認知の解明",
+    "authors": [
+      "Lance Ying",
+      "Aydan Y. Huang",
+      "Aviv Netanyahu",
+      "Andrei Barbu",
+      "Boris Katz",
+      "Joshua Tenenbaum",
+      "Tianmin Shu"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-07",
+    "topic": "Action Observation and Synchronization",
+    "summary_ja": "他者の行動から社会的情報を推論する際に、人間が直感的な物理法則と心理学をどのように統合しているかを検証した。物理的な力学を基にした計算モデル「SIMPLE」は、人間の目標や人間関係の判断を従来のモデルよりも正確に予測できることがわかった。ただし、本研究はシミュレーションアニメーションを用いた実験室ベースのものであり、実際の複雑な対人場面への一般化には限界がある。",
+    "why_ja": "この知見は、AIやロボットが人間の意図や関係性をより自然に理解し、協調動作を行うシステムを開発する際に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-09"
+  },
+  {
     "id": "W7242485344",
     "doi": "https://doi.org/10.1037/pspa0000502",
     "title_en": "Disclosing shortcomings in morality, sociability, and competence: Differing effects on trust.",
