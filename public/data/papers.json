@@ -1,5 +1,80 @@
 [
   {
+    "id": "W7161938271",
+    "doi": "https://doi.org/10.1093/pnasnexus/pgag431",
+    "title_en": "Tracking acquisition of cognitive maps in early- and late-onset blindness",
+    "title_ja": "視覚障害における空間認知マップの形成プロセスと個人差の解明",
+    "authors": [
+      "Maxime Bleau",
+      "Quentin Dessain",
+      "Laurence Dricot",
+      "Joseph Paul Nemargut",
+      "Ron C. Kupers",
+      "Maurice Ptito"
+    ],
+    "venue": "PNAS Nexus",
+    "published": "2026-12-09",
+    "topic": "Tactile and Sensory Interactions",
+    "summary_ja": "本研究では、視覚障害者が非視覚的な空間認知マップをどのように形成していくかを、マルチセンサVナビゲーション課題を用いて調査した。その結果、先天盲は定視覚者に比べて学習が遅いことや、視点変更時の方向判断精度が低下する一方で、訓練により両群ともにナビゲーション性能が向上することがわかった。ただし、本研究の参加者は小規模であり、特定の迷路課題を用いた実験結果であるため、日常の複雑な空間移動全般にそのまま一般化できるかは慎重な検討が必要である。",
+    "why_ja": "この知見は、視覚に頼らない空間把握の仕組みを理解し、視覚障害者向けの効率的な移動支援技術やナビゲーション訓練プログラムを開発する際に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-10"
+  },
+  {
+    "id": "W7211985230",
+    "doi": "https://doi.org/10.1037/xge0002031",
+    "title_en": "Emotional modulation of conflict inhibition: Conscious and subliminal effects in autistic traits.",
+    "title_ja": "自閉傾向と感情が認知制御に与える影響の解明",
+    "authors": [
+      "Yifan Xu",
+      "Shujuan Bao",
+      "Shuliang Mo"
+    ],
+    "venue": "Journal of Experimental Psychology General",
+    "published": "2026-12-07",
+    "topic": "Autism Spectrum Disorder Research",
+    "summary_ja": "意識的および潜在的な感情刺激が自閉傾向の高い人と低い人の葛藤抑制にどう影響するかを3つの実験で調べた。高自閉傾向の人は脅威的な感情条件下で意識の有無にかかわらず葛藤抑制が低下し、それは怒り顔に対する注意バイアスの違いに起因することがわかった。本研究は特定の実験課題と限られたサンプルに基づくものであり、すべての自閉症スペクトラム障害にそのまま一般化できるわけではない。",
+    "why_ja": "この知見は、自閉傾向を持つ人が感情的なプレッシャーの下でどのように情報を処理し行動しているかを理解し、対人支援や環境調整のアプローチを考える際に役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-10"
+  },
+  {
+    "id": "W7247638664",
+    "doi": "https://doi.org/10.1037/rev0000655",
+    "title_en": "A checklist of scientific rigor for evaluating psychological hypotheses around the world.",
+    "title_ja": "心理学研究の信頼性を高める異文化比較のチェックリスト",
+    "authors": [
+      "David P. Schmitt",
+      "Will M. Gervais"
+    ],
+    "venue": "Psychological Review",
+    "published": "2026-12-07",
+    "topic": "Cultural Differences and Values",
+    "summary_ja": "異文化比較を用いた心理学研究において、その利点を最大限に活かしつつ誤解や害を防ぐための方法論的分析を行った。不適切な比較による落とし穴を指摘し、サンプリングの偏りや測定上の課題を克服するための具体的なチェックリストを提示した。本研究は理論的・方法論的な提言であり、実際のデータ分析結果や特定のサンプルの検証に基づくものではない。",
+    "why_ja": "このチェックリストは、海外の心理学研究や文化的違いに関する情報を批判的に読み解き、日常生活やビジネスでの誤った一般化を防ぐ際に役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-10"
+  },
+  {
+    "id": "W7247681111",
+    "doi": "https://doi.org/10.1073/pnas.2538055123",
+    "title_en": "Dynamic force representations underlie visual perception of social movements",
+    "title_ja": "視覚的な社会運動の認知を支える力学的メカニズムの解明",
+    "authors": [
+      "Yiling Yun",
+      "Shuhao Fu",
+      "Yi-Chia Chen",
+      "Hongjing Lu"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-07",
+    "topic": "Action Observation and Synchronization",
+    "summary_ja": "単純な図形の動きから人間がどのように社会的相互作用を知覚するかを、潜在力モデルを用いて検証した。実験の結果、速度や位置などの運動学的特徴に加えて、引き合う力や反発する力といった力学的特徴を組み合わせることが、人間の類似性判断を最もよく説明することが示された。ただし、本研究は画面上の単純な図形を用いた実験に基づいており、実際の複雑な人間関係への一般化には限界がある。",
+    "why_ja": "この知見は、人間が他者の行動意図や社会的インタラクションを瞬時に察知する仕組みを理解し、自然なロボット動作の設計やアニメーション制作に応用できる。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-10"
+  },
+  {
     "id": "W4413133181",
     "doi": "https://doi.org/10.1093/pnasnexus/pgag424",
     "title_en": "A computational approach to disentangling the triggers of curiosity in children and adults",
