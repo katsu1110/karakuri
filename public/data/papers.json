@@ -1,5 +1,95 @@
 [
   {
+    "id": "W4383620451",
+    "doi": "https://doi.org/10.1037/rev0000662",
+    "title_en": "Qualitative constraints on models of eyewitness identification.",
+    "title_ja": "目撃証言の記憶モデルを検証する定性制約アプローチ",
+    "authors": [
+      "Kym Michelle McCormick"
+    ],
+    "venue": "Psychological Review",
+    "published": "2026-12-10",
+    "topic": "Memory Processes and Influences",
+    "summary_ja": "目撃証言の記憶表象と判断プロセスを説明する異なる2つの心理学的モデルが、同じ実験データに同様によく適合する場合にどう区別できるかを調べた。強制選択と順位付けのデータを用いた分析の結果、連続的強度モデルの予測は支持されたが、離散状態2高閾値モデルの前提となる質的制約はデータと矛盾することがわかった。ただし、この結果は特定の連続的モデルの完全な正しさを示すものではなく、検証されたのは特定のアーキテクチャのみであり他のモデルの可能性は排除されていない。",
+    "why_ja": "この知見は、裁判などにおける目撃証言の信頼性を評価する認知モデルの妥当性を厳密に見極める際に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-11"
+  },
+  {
+    "id": "W4406012716",
+    "doi": "https://doi.org/10.1037/rev0000649",
+    "title_en": "An integrated model of semantics and control, part 2: Solving the similarity paradox through context inference.",
+    "title_ja": "文脈が意味の類似性を動的に変える認知モデルの提案",
+    "authors": [
+      "Tyler Giallanza",
+      "Timothy Thomas Rogers",
+      "Jonathan D. Cohen"
+    ],
+    "venue": "Psychological Review",
+    "published": "2026-12-10",
+    "topic": "Categorization, perception, and language",
+    "summary_ja": "ヒトの認知における意味の類似性と柔軟な推論の矛盾を解消するため、文脈推論を組み込んだ統合意味制御モデルを提案した。シミュレーションと実験を通じて、このモデルが従来困難とされていた様々な推論や類似性課題のパフォーマンスを首尾一貫して説明できることが示された。ただし、本研究は主に計算モデルのシミュレーションと限定的な実験に基づくものであり、実際の多様な人間行動への一般化にはさらなる検証が必要である。",
+    "why_ja": "この知見は、AIが人間のようにより文脈に応じた柔軟な推論や概念理解を行うための新たな設計に応用できる。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-11"
+  },
+  {
+    "id": "W7129603593",
+    "doi": "https://doi.org/10.1073/pnas.2610358123",
+    "title_en": "Novelty-driven explorer entry fuels the collective acceleration of innovation",
+    "title_ja": "新奇性を追う探索者の参入がイノベーションの急成長を生む",
+    "authors": [
+      "Alessandro Bellina",
+      "Gabriele Di Bona",
+      "Giordano De Marzo",
+      "Vittorio Loreto"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-10",
+    "topic": "Innovation Diffusion and Forecasting",
+    "summary_ja": "個人の発見活動が緩やかであるにもかかわらず、なぜ集団的イノベーションが急激な成長を示すのかというメカニズムを数理モデルと実データから調べた。可能性の拡大が「ゴールドラッシュ」的な探索者の参入を促し、個人の緩やかな軌跡をシステム全体の加速的ダイナミクスへと変換していることがわかった。本研究は欧州特許庁とOpenAlexの過去40年間のデータに基づいており、実際の特許や論文のデータから得られた関係性を示すものであり因果関係を直接証明するものではない。",
+    "why_ja": "この知見は、企業や政策立案者が新規分野への人材参入を促し、技術革新のトレンドを予測するためのR&D戦略を立案する際に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-11"
+  },
+  {
+    "id": "W7222756905",
+    "doi": "https://doi.org/10.1037/rev0000663",
+    "title_en": "The theory of COping via Differentiation and Integration for Adapting: Introducing the CODIA model.",
+    "title_ja": "適応のためのコーディング新理論「CODIA」の提唱",
+    "authors": [
+      "Eolene Boyd-MacMillan",
+      "Chris Baumann",
+      "Derrick Silove",
+      "Valerie DeMarinis"
+    ],
+    "venue": "Psychological Review",
+    "published": "2026-12-10",
+    "topic": "Resilience and Mental Health",
+    "summary_ja": "本論文では、ストレスへの対処と適応の関係を説明する新しい統合モデル「CODIA理論」を提唱している。対処行動が分化と統合を経て適応に至るプロセスと、5つの調整効果が働く仕組みを理論的に示した。しかし、現段階では仮説の提示にとどまっており、実際のデータによる実証的検証や特定のサンプルにおける限界の検討は今後の課題である。",
+    "why_ja": "この理論は、人々が困難やトラウマに直面した際、どのように思考を深めて心身のバランスを取り戻すかを理解し、カウンセリングや支援プログラムの設計に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-11"
+  },
+  {
+    "id": "W7250237244",
+    "doi": "https://doi.org/10.1016/j.cognition.2026.106798",
+    "title_en": "Credit assignment in dual-tasking",
+    "title_ja": "マルチタスク中のエラー誤認メカニズムの解明",
+    "authors": [
+      "Peter Löschner",
+      "Robert Steinhauser",
+      "Marco Steinhauser"
+    ],
+    "venue": "Cognition",
+    "published": "2026-12-10",
+    "topic": "Neural and Behavioral Psychology Studies",
+    "summary_ja": "本研究は、複数のタスクを同時に行う際に人間がどのようにエラーを検出・帰属しているのか、そのメカニズムを解明することを目的とした。5つの実験の結果、あるタスクでの誤りを別のタスクのものと誤認する「クレジット割り当てエラー（CAE）」が実際に発生すること、そしてそれは同じ手（エフェクター）を使ってタスクを実行した際に顕著に増加することがわかった。ただし、本研究の実験は特定の心理的耐応期パラダイムにおける限定的な状況下で行われたものであり、日常のより複雑な環境一般にそのまま拡張できるかには限界がある。",
+    "why_ja": "この知見は、複数の作業を同時に行うマルチタスク環境において、どのような条件でミスを勘違いしやすいかを理解し、作業エラーを防ぐインターフェースや作業手順を設計する際に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-11"
+  },
+  {
     "id": "W7161938271",
     "doi": "https://doi.org/10.1093/pnasnexus/pgag431",
     "title_en": "Tracking acquisition of cognitive maps in early- and late-onset blindness",
