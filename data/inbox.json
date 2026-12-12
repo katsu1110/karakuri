@@ -6163,5 +6163,30 @@
     "confidence": "high",
     "drafted_at": "2026-12-11",
     "published_at": "2026-12-11"
+  },
+  {
+    "id": "W4399701663",
+    "doi": "https://doi.org/10.1016/j.cognition.2026.106800",
+    "title_en": "Perceptual similarity judgments reflect one's own discrimination capacities",
+    "authors": [
+      "Ali Moharramipour",
+      "William Zhou",
+      "Dobromir Rahnev",
+      "Hakwan C. Lau"
+    ],
+    "venue": "Cognition",
+    "published": "2026-12-11",
+    "topic": "Face Recognition and Perception",
+    "oa_status": "hybrid",
+    "abstract_en": "Perceptual similarity is a cornerstone for human learning and generalization. However, in assessing perceptual similarity between two stimuli, it is not well-defined which features or combinations of features one should focus on. The problem has accordingly been considered ill-posed, implying a lack of a clear ground-truth basis for similarity judgments. We hypothesized that the stimuli rated as subjectively similar are those that are, in fact, more challenging for oneself to discern in practice, in near-threshold settings (e.g., psychophysics experiments). Therefore, an individual's perceptual discrimination capacities can serve as a quasi-objective ground truth for determining whether two stimuli should be judged as similar. To test this idea, we asked participants to rank the similarity of face pairs and also separately measured their discrimination capacity for those pairs. We found a positive association between perceptual discrimination capacity and subjective perceptual dissimilarity, with this association being specific to each individual. The results indicate that perceptual similarity judgments reflect and predict one's own perceptual discrimination capacities. Overall, although subjective, similarity judgments are normative in that they are grounded in one's perceptual capacities, which can be measured through a psychophysical task with objective responses.",
+    "title_ja": "知覚の類似性判断は自身の識別能力を反映する",
+    "summary_ja": "他者との比較ではなく個人の識別能力が知覚的な類似性判断の基準になるかを調査した。自身の識別能力が高い刺激ペアほど主観的な非類似度が高くなることが示された。実験参加者が特定の条件や学生などに限定されているかは抄録から明記されていない。",
+    "why_ja": "この知見は、個人の主観的な判断ミスや物の見え方の違いを客観的な認知能力の観点から理解し、教育やデザインの分野で個人に合わせた情報提示を設計する際に役立つ。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-12",
+    "confidence": "high",
+    "drafted_at": "2026-12-12",
+    "published_at": "2026-12-12"
   }
 ]
