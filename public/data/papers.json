@@ -1,5 +1,24 @@
 [
   {
+    "id": "W4399701663",
+    "doi": "https://doi.org/10.1016/j.cognition.2026.106800",
+    "title_en": "Perceptual similarity judgments reflect one's own discrimination capacities",
+    "title_ja": "知覚の類似性判断は自身の識別能力を反映する",
+    "authors": [
+      "Ali Moharramipour",
+      "William Zhou",
+      "Dobromir Rahnev",
+      "Hakwan C. Lau"
+    ],
+    "venue": "Cognition",
+    "published": "2026-12-11",
+    "topic": "Face Recognition and Perception",
+    "summary_ja": "他者との比較ではなく個人の識別能力が知覚的な類似性判断の基準になるかを調査した。自身の識別能力が高い刺激ペアほど主観的な非類似度が高くなることが示された。実験参加者が特定の条件や学生などに限定されているかは抄録から明記されていない。",
+    "why_ja": "この知見は、個人の主観的な判断ミスや物の見え方の違いを客観的な認知能力の観点から理解し、教育やデザインの分野で個人に合わせた情報提示を設計する際に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-12"
+  },
+  {
     "id": "W4383620451",
     "doi": "https://doi.org/10.1037/rev0000662",
     "title_en": "Qualitative constraints on models of eyewitness identification.",
