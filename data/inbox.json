@@ -6188,5 +6188,27 @@
     "confidence": "high",
     "drafted_at": "2026-12-12",
     "published_at": "2026-12-12"
+  },
+  {
+    "id": "W7250744896",
+    "doi": "https://doi.org/10.1093/pnasnexus/pgag440",
+    "title_en": "Evidence sharing yields higher collective accuracy than conclusion sharing in a language model experiment",
+    "authors": [
+      "Eric Gladstone"
+    ],
+    "venue": "PNAS Nexus",
+    "published": "2026-12-12",
+    "topic": "Game Theory and Applications",
+    "oa_status": "gold",
+    "abstract_en": "A numerical majority can favor the wrong answer when a minority holds stronger evidence. I tested whether what language-model agents communicate affects collective accuracy in that setting. Five agents each received a private reading. Three weak readings favored the false state, and two stronger readings favored the true state. Holding the readings and network fixed, I asked agents to share either their readings and diagnosticity or their conclusions and confidence. With gpt-4.1-mini, the groups were correct in 100 of 100 evidence-sharing trials and 86 of 98 scorable conclusion-sharing trials. The paired advantage was 12 percentage points (95% bootstrap interval, 6 to 19) and was positive under all six aggregation rules tested. With claude-sonnet-4-6, both conditions were correct in all scorable trials, and the conclusion-sharing prompt often elicited evidence. The experiment shows that what agents are asked to share can affect collective accuracy even when they start with the same private information.",
+    "title_ja": "結論ではなく証拠の共有がLLMの集団的正確性を高める",
+    "summary_ja": "少数派が強い証拠を持つ状況において、大規模言語モデルのエージェント間で「証拠」を共有させるか「結論」を共有させるかが集団の正確性に与える影響を調べた。実験の結果、証拠を共有したグループは結論を共有したグループよりも高い正答率を示した。ただし、この結果は特定のLLMを用いた実験に基づくものであり、人間集団や他のモデル全般にそのまま一般化できるかは限定的である。",
+    "why_ja": "この知見は、チームや組織で意思決定を行う際に、意見の結論だけでなくその根拠となる情報を共有し合うことが誤った多数派の同調を防ぎ正解にたどり着くために役立つ。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-13",
+    "confidence": "high",
+    "drafted_at": "2026-12-13",
+    "published_at": "2026-12-13"
   }
 ]
