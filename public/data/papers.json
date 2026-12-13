@@ -1,5 +1,21 @@
 [
   {
+    "id": "W7250744896",
+    "doi": "https://doi.org/10.1093/pnasnexus/pgag440",
+    "title_en": "Evidence sharing yields higher collective accuracy than conclusion sharing in a language model experiment",
+    "title_ja": "結論ではなく証拠の共有がLLMの集団的正確性を高める",
+    "authors": [
+      "Eric Gladstone"
+    ],
+    "venue": "PNAS Nexus",
+    "published": "2026-12-12",
+    "topic": "Game Theory and Applications",
+    "summary_ja": "少数派が強い証拠を持つ状況において、大規模言語モデルのエージェント間で「証拠」を共有させるか「結論」を共有させるかが集団の正確性に与える影響を調べた。実験の結果、証拠を共有したグループは結論を共有したグループよりも高い正答率を示した。ただし、この結果は特定のLLMを用いた実験に基づくものであり、人間集団や他のモデル全般にそのまま一般化できるかは限定的である。",
+    "why_ja": "この知見は、チームや組織で意思決定を行う際に、意見の結論だけでなくその根拠となる情報を共有し合うことが誤った多数派の同調を防ぎ正解にたどり着くために役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-13"
+  },
+  {
     "id": "W4399701663",
     "doi": "https://doi.org/10.1016/j.cognition.2026.106800",
     "title_en": "Perceptual similarity judgments reflect one's own discrimination capacities",
