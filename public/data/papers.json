@@ -1,5 +1,25 @@
 [
   {
+    "id": "W7155680338",
+    "doi": "https://doi.org/10.1016/j.cognition.2026.106808",
+    "title_en": "Navigational ability and attentional control predict children's exploration",
+    "title_ja": "子どもの空間探索能力を支える注意力と道迷いの発達メカニズム",
+    "authors": [
+      "Qianqian Wan",
+      "Nathalie Moriarty",
+      "Shea E. Duarte",
+      "Simona Ghetti",
+      "Joy J. Geng"
+    ],
+    "venue": "Cognition",
+    "published": "2026-12-13",
+    "topic": "Spatial Cognition and Navigation",
+    "summary_ja": "7〜14歳の子どもと若い成人を対象に、大規模なバーチャル環境での自発的な探索行動と注意の向け方を調べた。その結果、子どもは大人に比べて空間を網羅的に探索できず、現在地の混乱による引き返しや目立つ刺激への過剰な注意が見られた。本研究は小規模なサンプルに基づくバーチャル環境での実験であり、実際の物理空間や多様な文化圏への一般化には限界がある。",
+    "why_ja": "この知見は、子どもの学習環境をデザインする際や、迷子を防ぐための空間設計を考える際に役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-14"
+  },
+  {
     "id": "W7250744896",
     "doi": "https://doi.org/10.1093/pnasnexus/pgag440",
     "title_en": "Evidence sharing yields higher collective accuracy than conclusion sharing in a language model experiment",
