@@ -1,5 +1,104 @@
 [
   {
+    "id": "W7138997803",
+    "doi": "https://doi.org/10.1037/pspp0000628",
+    "title_en": "Reciprocal effects between loneliness and self-esteem across time.",
+    "title_ja": "孤独感と自尊心の関係：時間が経つにつれてどう変化するか",
+    "authors": [
+      "Yixin Tang",
+      "Debora Brickau",
+      "Ulrich Orth",
+      "Maike Luhmann"
+    ],
+    "venue": "Journal of Personality and Social Psychology",
+    "published": "2026-12-14",
+    "topic": "Personality Traits and Psychology",
+    "summary_ja": "個人内の孤独感と自尊心が時間とともにどのように関連し変化するかを、2つの大規模な長期パネルデータを用いて連続時間モデリングにより調べた。その結果、オランダの代表サンプルを用いた研究1では孤独感が自尊心を低下させる影響がその逆よりも強いことが示され、ドイツのサンプルを用いた研究2でも孤独感から自尊心への影響が支持された。ただし、サンプルはオランダとドイツの特定の社会文化圏に限定されており、因果関係の普遍性については今後のさらなる検証が必要である。",
+    "why_ja": "この知見は、孤独感が単なる感情にとどまらず自尊心の低下を引き起こす要因となり得ることを示しており、孤独感の早期ケアが個人のメンタルヘルス維持に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-15"
+  },
+  {
+    "id": "W7251582650",
+    "doi": "https://doi.org/10.1037/bul0000541",
+    "title_en": "Cattell–Horn–Carroll-based perspectives on the Flynn effect: A meta-analysis on generational IQ test score changes (1909–2024).",
+    "title_ja": "フリン効果の再検証：世代ごとの知能テスト得点変化のドメイン別メタ分析",
+    "authors": [
+      "Sandra Oberleiter",
+      "Jonathan Fries",
+      "Johanna Heller",
+      "Fabian A. Bodensteiner",
+      "Benedikt Steininger",
+      "Eleni Petkari",
+      "Martin Voracek",
+      "William Revelle",
+      "Jakob Pietschnig"
+    ],
+    "venue": "Psychological Bulletin",
+    "published": "2026-12-14",
+    "topic": "Cognitive Abilities and Testing",
+    "summary_ja": "1909年から2024年までの知能テスト得点の世代間変化（フリン効果）を、Cattell-Horn-Carroll（CHC）理論の枠組みを用いてメタ分析で調べた。その結果、知能の領域によって得点の上昇や下降の傾向が大きく異なり、一様な変化ではないことがわかった。ただし、過去の研究の大部分では測定不変性が検証されておらず、真の知能変化を反映しているかは不明であるため、結果の解釈には限界がある。",
+    "why_ja": "この知見は、知能テストの結果や教育効果を評価する際に、単純な全体的スコアではなく、具体的な認知能力の領域ごとに分けて慎重に評価する必要がある場面で役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-15"
+  },
+  {
+    "id": "W7251865078",
+    "doi": "https://doi.org/10.1093/pnasnexus/pgag434",
+    "title_en": "Intellectual humility and voter responses to national election outcomes in polarized contexts: Evidence from two nations",
+    "title_ja": "知的好奇心と謙虚さが選挙敗北時の心理的レジリエンスを高める",
+    "authors": [
+      "Seval Gündemir",
+      "Moritz Appels",
+      "Michal Lehmann",
+      "Trevor Spelman",
+      "Paulina Gastl"
+    ],
+    "venue": "PNAS Nexus",
+    "published": "2026-12-14",
+    "topic": "Forgiveness and Related Behaviors",
+    "summary_ja": "自分の知識が不十分かもしれないと認める「知的な謙虚さ」が、選挙結果に対する有権者の反応にどう影響するかを2カ国の調査で調べた。その結果、知的な謙虚さが高い人は、選挙で支持政党が敗北した際により上手に対処でき、対立政党への感情的極化や分極化が軽減されやすいことがわかった。ただし、本研究は米国の2大政党制とドイツの多党制という特定の政治文脈におけるデータに基づいており、因果関係の断定にはさらなる検証が必要である。",
+    "why_ja": "この知見は、政治的意見の対立が激しい場面において、自分の意見を絶対視せず謙虚さを持つことが、社会的な分断をやわらげ、健全な対話を促進する手がかりとして役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-15"
+  },
+  {
+    "id": "W7251971367",
+    "doi": "https://doi.org/10.1037/rev0000656",
+    "title_en": "Beyond the pitch helix: The limits of geometrical models of musical pitch.",
+    "title_ja": "音楽のピッチ知覚を説明する幾何学モデルの限界と妥当性",
+    "authors": [
+      "Raja Marjieh",
+      "Thomas L. Griffiths",
+      "Nori Jacoby"
+    ],
+    "venue": "Psychological Review",
+    "published": "2026-12-14",
+    "topic": "Neuroscience and Music Perception",
+    "summary_ja": "音楽や音声のピッチ知覚を説明する代表的な幾何学モデルが、多様な課題や経験の違いをどこまで説明できるかを9つの実験（N=592）で検証した。その結果、選択的注意を考慮したモデルは全体的な平均データによく適合するものの、個別の課題におけるパフォーマンスの大きな変動までは十分に捉えきれないことがわかった。本研究のサンプルは幅広い音楽的経験を持つ参加者を含んでいるが、知覚的因果関係の特定には課題文脈や経験に応じた重み付けの変動をさらに探る必要がある。",
+    "why_ja": "この知見は、音楽教育や音声デザインにおいて、人々の聴覚的認知の個人差や文脈に応じた感じ方の違いを正確に考慮したアプローチを設計する際に役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-15"
+  },
+  {
+    "id": "W7252022653",
+    "doi": "https://doi.org/10.1073/pnas.2622878123",
+    "title_en": "Task goals configure the neural encoding of action selection in the caudal prefrontal cortex",
+    "title_ja": "前頭葉が抽象的な目標を目的に応じた具体的な行動へ変換する神経メカニズムの解明",
+    "authors": [
+      "Matthew C. Rosen",
+      "Samuel I. Rantaniemi-David",
+      "David A. Freedman"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-14",
+    "topic": "Neural and Behavioral Psychology Studies",
+    "summary_ja": "本研究は、マカクザルを対象に、視覚的な分類課題とサッケード課題を組み合わせた実験を行い、前頭葉尾部（cPFC）がどのように行動目標を表現し行動選択を制御しているのかを調べた。その結果、cPFC内には入れ子状になった異なる目標を独立して表現する神経活動の部分空間が存在し、同じ視覚刺激に対しても目標に応じて異なる動的変化を生み出して異なる行動選択を可能にしていることがわかった。ただし、本研究はサルを用いた実験に基づく神経生理学的な知見であり、人間の高度な意思決定や日常行動への直接的な一般化には限界がある。",
+    "why_ja": "この知見は、人間の脳が状況や目標に応じていかに柔軟に行動を切り替え、複雑なタスクを効率的にこなしているかを理解する手がかりとなる。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-15"
+  },
+  {
     "id": "W7155680338",
     "doi": "https://doi.org/10.1016/j.cognition.2026.106808",
     "title_en": "Navigational ability and attentional control predict children's exploration",
