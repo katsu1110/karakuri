@@ -6415,5 +6415,29 @@
     "confidence": "high",
     "drafted_at": "2026-12-16",
     "published_at": "2026-12-16"
+  },
+  {
+    "id": "W7252576716",
+    "doi": "https://doi.org/10.1177/01461672261510782",
+    "title_en": "Faster Speakers Are Perceived as More Extraverted",
+    "authors": [
+      "Giovanni Luca Cascio Rizzo",
+      "Ignazio Ziano",
+      "Deming Wang"
+    ],
+    "venue": "Personality and Social Psychology Bulletin",
+    "published": "2026-12-16",
+    "topic": "Personality Traits and Psychology",
+    "oa_status": "hybrid",
+    "abstract_en": "Might the way people speak shape how others see them? Across eight studies (N = 5,558), we find that faster speakers are perceived as more extraverted (meta-analytic r = .29, 95% CI [0.19, 0.39]). This holds both when speaking rate is manipulated and when it varies naturally. Social ease, how comfortable a speaker seems in social situations, statistically accounts for the effect: fast speakers seem more socially at ease, which raises perceived extraversion. The effect also depends on context: it is stronger when the speaker is described as socially comfortable or talking to a friend, and weaker when the speaker is described as uneasy or talking to a stranger. In a mock hiring task, faster speakers were rated as more hirable for a social job (sales) but not a solitary one (administrative). These findings show how vocal cues shape personality impressions, with implications for self-presentation and organizational decision-making.",
+    "title_ja": "早口な人は外向的だと見なされやすい：音声の手がかりが与える印象への影響",
+    "summary_ja": "話すスピードが他者のパーソナリティ知覚に与える影響について、8つの研究（総計5,558人）を用いて調査した。その結果、早口な人はより外向的であると知覚されやすく、その理由は社会的によりリラックスして見えるからであることが分かった。ただし、この効果の大きさは文脈や対話の状況によって変動する可能性がある。",
+    "why_ja": "この知見は、面接やプレゼンテーションなどの自己表現において、話すスピードを意識することで他者に与える印象をコントロールするのに役立つ。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-17",
+    "confidence": "high",
+    "drafted_at": "2026-12-17",
+    "published_at": "2026-12-17"
   }
 ]
