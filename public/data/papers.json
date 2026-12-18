@@ -1,5 +1,76 @@
 [
   {
+    "id": "W4410951284",
+    "doi": "https://doi.org/10.1037/rev0000658",
+    "title_en": "The temporal dynamics of work: A normative account of procrastination and its correlates, consequences, and the effects of interventions.",
+    "title_ja": "先延ばし行動を数理モデルで解明する統一理論の提案",
+    "authors": [
+      "Pei Yuan Zhang",
+      "Wei Ji Ma"
+    ],
+    "venue": "Psychological Review",
+    "published": "2026-12-17",
+    "topic": "Perfectionism, Procrastination, Anxiety Studies",
+    "summary_ja": "著者は、先延ばし行動のメカニズムや介入の効果を包括的に説明するため、逐次決定プロセスに基づく新しい数理モデルを構築した。その結果、報酬の遅延や完璧主義、努力コストの関数形が先延ばしや疲弊を引き起こす具体的な時間パターンを明らかにすることに成功した。ただし、本研究は理論的・数理的なモデル構築と一部の検証に基づくものであり、実際の多様な集団における実証的限界や個別の文脈への適用についてはさらなる検証が必要である。",
+    "why_ja": "この知見は、仕事や学習における先延ばしを防ぐための期限設定や報酬設計の仕組みを科学的に理解し、個人の生産性向上や適切な介入策を考える際に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-18"
+  },
+  {
+    "id": "W7252668500",
+    "doi": "https://doi.org/10.1073/pnas.2602683123",
+    "title_en": "From job postings to workforce information with open tools",
+    "title_ja": "求人広告から労働市場のスキルを可視化するオープンツール",
+    "authors": [
+      "Stephen Meisenbacher",
+      "Svetlozar Nestorov",
+      "Peter Norlander"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-17",
+    "topic": "Computational and Text Analysis Methods",
+    "summary_ja": "求人広告のテキストから標準的なスキルや職業データを効率的に抽出するオープンソースの自然言語処理ツールキットを開発し、その有用性を検証した。求人データを用いたタスクベースの職業関連性モデルは、従来の労働市場情報よりも実際の労働者の移動をより正確に捉えられることがわかった。本研究は特定の公開求人データと提示されたモデルに基づくものであり、すべての労働市場の動向を完全に網羅しているわけではない。",
+    "why_ja": "この知見は、急速に変化する労働市場において求職者や企業が最新のスキル需要を正確に把握し、キャリア形成や人材採用のミスマッチを防ぐために役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-18"
+  },
+  {
+    "id": "W7252677555",
+    "doi": "https://doi.org/10.1037/xge0002040",
+    "title_en": "Long-term memory for visual search targets is virtually perfect.",
+    "title_ja": "視覚探索で探した目標物の長期記憶はほぼ完璧である",
+    "authors": [
+      "Seth A. Marx",
+      "Mariami P. Zhuzhunashvili",
+      "Xinger Yu",
+      "Geoffrey F. Woodman"
+    ],
+    "venue": "Journal of Experimental Psychology: General",
+    "published": "2026-12-17",
+    "topic": "Memory Processes and Influences",
+    "summary_ja": "視覚探索の際に用いられる記憶がワーキングメモリと長期記憶のどちらに保存されているかを調べた。実験の結果、参加者は探索した目標物に対して極めて高い再認記憶を示し、探索対象の準備をするだけでも高精度な記憶が形成されることがわかった。ただし、本研究は健康な若年成人を対象とした実験室での結果であり、多様な集団や実環境一般にそのまま一般化できるかは限定的である。",
+    "why_ja": "この知見は、日常の探し物やデザインにおいて、注意を向けた対象が人間の脳に強固に記憶される仕組みを理解し、効率的な視覚情報の提示やインターフェース設計に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-18"
+  },
+  {
+    "id": "W7252702413",
+    "doi": "https://doi.org/10.1037/xge0002039",
+    "title_en": "Competition for guidance of attention by long-term memory and working memory: Implications for template maintenance, implementation, and combination.",
+    "title_ja": "視覚探索における長期記憶とワーキングメモリの注意誘導の競合",
+    "authors": [
+      "Andrew Hollingworth",
+      "Ariel M Kershner"
+    ],
+    "venue": "Journal of Experimental Psychology: General",
+    "published": "2026-12-17",
+    "topic": "Visual perception and processing mechanisms",
+    "summary_ja": "視覚探索において長期記憶とワーキングメモリのテンプレートがどのように競合し注意を誘導するかを3つの実験で調べた。その結果、ワーキングメモリに基づく注意誘導は長期記憶よりも効率的に働き、両者が競合した場合にはワーキングメモリが優位に支配することがわかった。ただし、本研究は視覚探索課題における実験室での短期的反応を扱ったものであり、日常の複雑な環境や多様な集団にそのまま一般化できるかは限定的である。",
+    "why_ja": "この知見は、マルチタスクや情報過多の状況において、人間の注意が直近の情報（ワーキングメモリ）に強く引き付けられるメカニズムを理解し、インターフェース設計や教育現場での情報提示を最適化する際に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-18"
+  },
+  {
     "id": "W7252576716",
     "doi": "https://doi.org/10.1177/01461672261510782",
     "title_en": "Faster Speakers Are Perceived as More Extraverted",
