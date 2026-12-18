@@ -6439,5 +6439,100 @@
     "confidence": "high",
     "drafted_at": "2026-12-17",
     "published_at": "2026-12-17"
+  },
+  {
+    "id": "W4410951284",
+    "doi": "https://doi.org/10.1037/rev0000658",
+    "title_en": "The temporal dynamics of work: A normative account of procrastination and its correlates, consequences, and the effects of interventions.",
+    "authors": [
+      "Pei Yuan Zhang",
+      "Wei Ji Ma"
+    ],
+    "venue": "Psychological Review",
+    "published": "2026-12-17",
+    "topic": "Perfectionism, Procrastination, Anxiety Studies",
+    "oa_status": "green",
+    "abstract_en": "Procrastination undermines goals that require consistent effort over extended periods. While existing theories explain isolated aspects of procrastination, the field lacks a unifying theory. We present such a theory: a normative account of the correlates and consequences of procrastination and the effects of interventions. Crucially, it describes procrastination in terms of the time course of work. In our theory, procrastination emerges from a sequential decision-making process: At each time point, an individual chooses between working and postponing. Using dynamic programming, we derive the time course of work: three temporal patterns in which procrastination appears under delayed reward, and additional patterns under two interventions. The theory formalizes two factors absent from existing accounts. The first is perfectionism: The theory predicts that its relationship with procrastination depends on moderating factors such as temporal discounting, explaining the mixed empirical findings. We validate this component empirically. The second is the shape of the effort-cost function, a previously underexplored factor that also lets the theory account for exhaustion as a consequence of procrastination. Beyond these, the theory reproduces established effects of temporal discounting, task aversiveness, the utility of alternative activities, and total time available, and consequences such as poorer performance and lower reward. Finally, it predicts the effects of immediate rewards (at graded levels of immediacy) and intermediate deadlines on both the severity of procrastination and its downstream consequences. Overall, our framework captures the multifaceted nature of procrastination, shows that it can emerge from utility maximization, and sets the stage for new experimental directions. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+    "title_ja": "先延ばし行動を数理モデルで解明する統一理論の提案",
+    "summary_ja": "著者は、先延ばし行動のメカニズムや介入の効果を包括的に説明するため、逐次決定プロセスに基づく新しい数理モデルを構築した。その結果、報酬の遅延や完璧主義、努力コストの関数形が先延ばしや疲弊を引き起こす具体的な時間パターンを明らかにすることに成功した。ただし、本研究は理論的・数理的なモデル構築と一部の検証に基づくものであり、実際の多様な集団における実証的限界や個別の文脈への適用についてはさらなる検証が必要である。",
+    "why_ja": "この知見は、仕事や学習における先延ばしを防ぐための期限設定や報酬設計の仕組みを科学的に理解し、個人の生産性向上や適切な介入策を考える際に役立つ。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-18",
+    "confidence": "high",
+    "drafted_at": "2026-12-18",
+    "published_at": "2026-12-18"
+  },
+  {
+    "id": "W7252668500",
+    "doi": "https://doi.org/10.1073/pnas.2602683123",
+    "title_en": "From job postings to workforce information with open tools",
+    "authors": [
+      "Stephen Meisenbacher",
+      "Svetlozar Nestorov",
+      "Peter Norlander"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-17",
+    "topic": "Computational and Text Analysis Methods",
+    "oa_status": "hybrid",
+    "abstract_en": "To facilitate matches between workers and employers, public employment agencies collect and distribute job postings, and produce standard information about skills requirements in occupations. Public skills information struggles to keep pace with change; proprietary alternatives based on current postings are not easily accessed or evaluated. To enable the production of current, comparable, interpretable skills, and other data from the high-volume feed of job postings from labor exchanges, we build the Job Ad Analysis Toolkit, an open-source suite of efficient natural language processing tools that extract data from text according to standard taxonomies of work. We show that a task-based model of occupational relatedness using data extracted from job postings captures more observed occupational mobility than the established workforce information product. We propose that trustworthy, open tools capable of transforming text into differentiated yet standard workforce data provide essential infrastructure for researchers and institutions.",
+    "title_ja": "求人広告から労働市場のスキルを可視化するオープンツール",
+    "summary_ja": "求人広告のテキストから標準的なスキルや職業データを効率的に抽出するオープンソースの自然言語処理ツールキットを開発し、その有用性を検証した。求人データを用いたタスクベースの職業関連性モデルは、従来の労働市場情報よりも実際の労働者の移動をより正確に捉えられることがわかった。本研究は特定の公開求人データと提示されたモデルに基づくものであり、すべての労働市場の動向を完全に網羅しているわけではない。",
+    "why_ja": "この知見は、急速に変化する労働市場において求職者や企業が最新のスキル需要を正確に把握し、キャリア形成や人材採用のミスマッチを防ぐために役立つ。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-18",
+    "confidence": "high",
+    "drafted_at": "2026-12-18",
+    "published_at": "2026-12-18"
+  },
+  {
+    "id": "W7252677555",
+    "doi": "https://doi.org/10.1037/xge0002040",
+    "title_en": "Long-term memory for visual search targets is virtually perfect.",
+    "authors": [
+      "Seth A. Marx",
+      "Mariami P. Zhuzhunashvili",
+      "Xinger Yu",
+      "Geoffrey F. Woodman"
+    ],
+    "venue": "Journal of Experimental Psychology: General",
+    "published": "2026-12-17",
+    "topic": "Memory Processes and Influences",
+    "oa_status": "hybrid",
+    "abstract_en": "Where do we store the memory representations that we use to guide attention, in working memory or in long-term memory? If the memories of targets were stored in long-term memory, then we should find highly accurate subsequent memory for these items-even after participants viewed many objects during search. Using a simple visual search task followed by a surprise long-term memory test, 70 healthy young adults demonstrated incidental learning of search targets that resulted in ceiling levels of recognition across experiments. Next, we showed that even preparing to search for an object results in memory accuracy at ceiling, unlike distractor memory, which was at chance levels, or memory for items in a change-detection task, which was significantly lower. Our findings demonstrate that visual long-term memory stores high-fidelity representations of the objects we use to control processing during visual search. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+    "title_ja": "視覚探索で探した目標物の長期記憶はほぼ完璧である",
+    "summary_ja": "視覚探索の際に用いられる記憶がワーキングメモリと長期記憶のどちらに保存されているかを調べた。実験の結果、参加者は探索した目標物に対して極めて高い再認記憶を示し、探索対象の準備をするだけでも高精度な記憶が形成されることがわかった。ただし、本研究は健康な若年成人を対象とした実験室での結果であり、多様な集団や実環境一般にそのまま一般化できるかは限定的である。",
+    "why_ja": "この知見は、日常の探し物やデザインにおいて、注意を向けた対象が人間の脳に強固に記憶される仕組みを理解し、効率的な視覚情報の提示やインターフェース設計に役立つ。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-18",
+    "confidence": "high",
+    "drafted_at": "2026-12-18",
+    "published_at": "2026-12-18"
+  },
+  {
+    "id": "W7252702413",
+    "doi": "https://doi.org/10.1037/xge0002039",
+    "title_en": "Competition for guidance of attention by long-term memory and working memory: Implications for template maintenance, implementation, and combination.",
+    "authors": [
+      "Andrew Hollingworth",
+      "Ariel M Kershner"
+    ],
+    "venue": "Journal of Experimental Psychology: General",
+    "published": "2026-12-17",
+    "topic": "Visual perception and processing mechanisms",
+    "oa_status": "hybrid",
+    "abstract_en": "Attentional guidance relies on templates maintained in visual working memory (VWM) and long-term memory (LTM). Understanding the computation of attentional priority depends on understanding how these sources of bias are combined. Across three experiments, we examined the competition between VWM and LTM templates during visual search. In a learning session, one color reliably predicted the target, establishing an LTM bias. In the main session, we introduced a VWM color to be remembered. When examined independently, both LTM and VWM produced robust attentional guidance to matching items. However, guidance from VWM was implemented more efficiently than guidance from LTM. When placed in competition, VWM-based guidance dominated: A VWM-matching item was the first object fixated on the majority of trials, even when the LTM-matching item perfectly predicted the target. Additionally, we observed that the mere addition of a concurrent VWM load impaired the implementation of guidance from an LTM template, even in the absence of a VWM-matching competitor, suggesting continued dependence on VWM. We propose that the maintenance of static, repeated search templates is offloaded to LTM but that the implementation of guidance necessarily requires template reactivation in VWM. Finally, we propose that when placed in competition, asynchronous inputs to the priority map from VWM- and LTM-based modulation produce the observed dominance by VWM. (PsycInfo Database Record (c) 2026 APA, all rights reserved).",
+    "title_ja": "視覚探索における長期記憶とワーキングメモリの注意誘導の競合",
+    "summary_ja": "視覚探索において長期記憶とワーキングメモリのテンプレートがどのように競合し注意を誘導するかを3つの実験で調べた。その結果、ワーキングメモリに基づく注意誘導は長期記憶よりも効率的に働き、両者が競合した場合にはワーキングメモリが優位に支配することがわかった。ただし、本研究は視覚探索課題における実験室での短期的反応を扱ったものであり、日常の複雑な環境や多様な集団にそのまま一般化できるかは限定的である。",
+    "why_ja": "この知見は、マルチタスクや情報過多の状況において、人間の注意が直近の情報（ワーキングメモリ）に強く引き付けられるメカニズムを理解し、インターフェース設計や教育現場での情報提示を最適化する際に役立つ。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-18",
+    "confidence": "high",
+    "drafted_at": "2026-12-18",
+    "published_at": "2026-12-18"
   }
 ]
