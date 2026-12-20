@@ -6610,5 +6610,30 @@
     "confidence": "high",
     "drafted_at": "2026-12-19",
     "published_at": "2026-12-19"
+  },
+  {
+    "id": "W7114948944",
+    "doi": "https://doi.org/10.1177/01461672261513597",
+    "title_en": "Lay Conceptions of Narcissism: A Prototype Approach",
+    "authors": [
+      "Sarah Francis Smith",
+      "Avalon A. Ross",
+      "Travis Proulx",
+      "Geoffrey Haddock"
+    ],
+    "venue": "Personality and Social Psychology Bulletin",
+    "published": "2026-12-18",
+    "topic": "Personality Traits and Psychology",
+    "oa_status": "hybrid",
+    "abstract_en": "Despite decades of theorizing, narcissism's fundamental qualities remain debated. Across four studies (Ns = 100-202), we used prototype analysis to examine how people structure their concept of narcissism. Studies 1 to 2 identified 49 features and classified them as central, peripheral, or marginal to narcissism. Studies 3 to 4 empirically supported this ordinal structure: more central features elicited higher narcissism ratings in an impression formation task (ηp2 = .81) and faster classification as features of narcissism (ηp2 = .22). Central features primarily reflected grandiosity (e.g., vanity, attention-seeking) and egocentricity (e.g., selfishness, self-centeredness). Participants higher in narcissism also evaluated lay-perceived features of narcissism more positively, particularly those perceived as more central. Together, the findings demonstrate that lay conceptions of narcissism form a coherent prototype emphasizing grandiose and egocentric qualities, providing insight into how narcissism is recognized and interpreted in everyday life.",
+    "title_ja": "人々はナルシシズムをどう捉えているか：プロトタイプ研究",
+    "summary_ja": "一般の人々がナルシシズムに対してどのような概念構造を持っているかを4つの研究で調べた。その結果、ナルシシズムの特徴は中心的・周辺的・周縁的に分類され、中心的な特徴としては誇大性と自己中心性が挙げられることがわかった。ただし、本研究は限られたサンプルサイズに基づくものであり、文化的な偏りや一般化の限界についてはさらなる検証が必要である。",
+    "why_ja": "この知見は、日常生活において他者のナルシシズム的な言動を人々がどのように認識し解釈しているかを理解するのに役立つ。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-20",
+    "confidence": "high",
+    "drafted_at": "2026-12-20",
+    "published_at": "2026-12-20"
   }
 ]
