@@ -1,5 +1,89 @@
 [
   {
+    "id": "W4415772294",
+    "doi": "https://doi.org/10.1038/s41562-026-02624-z",
+    "title_en": "Task-optimized models of sensory uncertainty reproduce human confidence judgements",
+    "title_ja": "人間は知覚の曖昧さを正確に把握して自信を調整している",
+    "authors": [
+      "Lakshmi Narasimhan Govindarajan",
+      "Sagarika Alavilli",
+      "Josh H. McDermott"
+    ],
+    "venue": "Nature Human Behaviour",
+    "published": "2026-12-21",
+    "topic": "Neuroscience and Music Perception",
+    "summary_ja": "感覚入力の曖昧さに対する人間の不確実性の表現を評価するため、刺激から不確実性を推定するタスク最適化モデルを開発し人間の自信判断と比較した。音源定位とピッチ知覚において、人間の自信はモデルの不確実性と一致して体系的に変動することがわかった。ただし、本研究は特定の聴覚課題における実験室環境のモデルに基づいており、より多様な自然環境や他の知覚ドメインにそのまま一般化できるかは今後の検証が必要である。",
+    "why_ja": "この知見は、人間が自分の判断の確からしさを適切に自覚できる状況とそうでない状況を見極め、AIや人の意思決定支援システムの設計に役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-22"
+  },
+  {
+    "id": "W7134239281",
+    "doi": "https://doi.org/10.1073/pnas.2521806123",
+    "title_en": "Cognitive capacity and control in the evolution of intelligence",
+    "title_ja": "動物の知性の進化における認知容量と制御の相互作用",
+    "authors": [
+      "Cameron Rouse Turner",
+      "Evan M. Russek",
+      "Amanda Madeleine Seed",
+      "Emma Suvi McEwen",
+      "Natalia Vélez",
+      "Thomas J. H. Morgan",
+      "Griffiths Thomas"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-21",
+    "topic": "Cognitive Abilities and Testing",
+    "summary_ja": "記憶の容量と制御という制約がどのように知性の進化を形作るかを調べるため、著者らは機械論的な進化モデルを構築した。モデルの分析と人間およびアカゲザルのデータ比較から、容量と制御は相乗効果を持つが、制御を有効にする前提として容量への投資が優先されることがわかった。本研究はシミュレーションと特定の霊長類データに基づくものであり、すべての動物種や多様な実環境の行動へ直接一般化できるかは今後の検証が必要である。",
+    "why_ja": "この知見は、AIの設計や人間の学習・記憶トレーニングにおいて、リソースの割り振りと制御能力のバランスを最適化する際に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-22"
+  },
+  {
+    "id": "W7253839148",
+    "doi": "https://doi.org/10.1073/pnas.2521802123",
+    "title_en": "The same but different: Neuroplastic differentiation of language and toolmaking",
+    "title_ja": "言語と道具作りの脳内メカニズムは経験によって分化する",
+    "authors": [
+      "S. Vijayakumar",
+      "Cheng Liu",
+      "Shay Pezzulo",
+      "Sonia Singh",
+      "Christopher M. Conway",
+      "Justin Pargeter",
+      "Nada Khreisheh",
+      "Dietrich Stout",
+      "Erin E. Hecht"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-21",
+    "topic": "Hemispheric Asymmetry in Neuroscience",
+    "summary_ja": "石器製作の集中訓練が脳の神経回路に与える変化をDWIと行動評価を用いて調査した。訓練により特定の神経線維の非対称性に変化が見られた一方で、複雑な配列処理能力と道具製作スキル間に関連は認められなかった。本研究は特定の訓練を受けた被験者に基づくものであり、一般化には限界がある。",
+    "why_ja": "この知見は、異なる複雑なスキルを学ぶ際の効果的な学習プログラムやトレーニング方法を設計する場面で役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-22"
+  },
+  {
+    "id": "W7253863743",
+    "doi": "https://doi.org/10.1073/pnas.2521801123",
+    "title_en": "The neural basis of spatial exploration and decision-making",
+    "title_ja": "動物の空間探索と意思決定を生み出す神経回路モデルの解明",
+    "authors": [
+      "Vit Piskovsky",
+      "August Paula",
+      "Dan Gorbonos",
+      "Philip K. Maini",
+      "Iain D. Couzin"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-21",
+    "topic": "Memory and Neural Mechanisms",
+    "summary_ja": "動物の移動方略とナビゲーション回路の神経ダイナミクスとの関係を数理モデル化し、そのメカニズムを調べた。分析の結果、神経活動によって意思決定と異なる二種類の探索行動が生み出され、外部の手がかりや内部の状態に応じてこれらが自発的に切り替わることがわかった。本研究は抽象的な数理モデルに基づく理論的成果であり、実際の動物や人間における実証データや個体差についてはさらなる検証が必要である。",
+    "why_ja": "この知見は、動物や人間が不確実な環境でどのように探索行動と意思決定を切り替えているかを理解し、AIの自律移動アルゴリズムやロボット工学の設計に応用できる。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-22"
+  },
+  {
     "id": "W7114948944",
     "doi": "https://doi.org/10.1177/01461672261513597",
     "title_en": "Lay Conceptions of Narcissism: A Prototype Approach",
