@@ -1,5 +1,95 @@
 [
   {
+    "id": "W4401907725",
+    "doi": "https://doi.org/10.1177/09567976261511007",
+    "title_en": "Why Is a Raven Like a Writing Desk? The Interplay of Visual and Semantic Characteristics of Animacy in Object Perception",
+    "title_ja": "生物らしくない生物？視覚と意味の矛盾がもの認識に与える影響",
+    "authors": [
+      "Inga María Ólafsdóttir",
+      "Brent Pitchford",
+      "Marelle Maeekalle",
+      "Heida Maria Sigurdardottir"
+    ],
+    "venue": "Psychological Science",
+    "published": "2026-12-22",
+    "topic": "Categorization, perception, and language",
+    "summary_ja": "本研究では、見た目と本来の意味が一致しない物体を用いて、視覚情報と意味的情報の対立が物体の識別や分類にどう影響するかを調べた。実験の結果、人の脳は物体の生物性や見た目と意味の矛盾度に応じて、視覚情報と意味情報の重要度を切り替えて処理していることがわかった。ただし、アイスランドの成人を対象とした4つの実験に基づく知見であり、サンプルや文化的な背景が限定されている点には注意が必要である。",
+    "why_ja": "この知見は、フェイク商品や模倣品のデザインを見る人がどのように誤認するかを理解し、より直感的に区別しやすい製品を開発する際に役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-23"
+  },
+  {
+    "id": "W4412022664",
+    "doi": "https://doi.org/10.1177/09567976261508789",
+    "title_en": "Humans adaptively delay planning using cognitive maps",
+    "title_ja": "人間は認知マップを活用して計画の実行を適応的に遅らせる",
+    "authors": [
+      "Paul B. Sharp",
+      "Eran Eldar"
+    ],
+    "venue": "Psychological Science",
+    "published": "2026-12-22",
+    "topic": "Neural and Behavioral Psychology Studies",
+    "summary_ja": "人間の脳が認知資源の節約のためにどのように計画の開始タイミングを調整しているかを調べた。その結果、人々は特定の状況下で計画を意図的に遅らせ、経験を通じてその能力を向上させることが明らかになった。ただし、本研究は英国と米国のオンライン参加者を対象とした実験に基づいているため、文化的背景や年齢層が異なる集団への一般化には限界がある。",
+    "why_ja": "この知見は、仕事や学習において無駄な思考の消耗を防ぎ、最も効果的なタイミングで戦略的思考を割り当てるための時間管理術に応用できる。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-23"
+  },
+  {
+    "id": "W7134981882",
+    "doi": "https://doi.org/10.1177/09567976261506952",
+    "title_en": "Confounds Protocols: Collecting and Analyzing Participant Explanations to Identify Confounds (and Sometimes Mechanisms)",
+    "title_ja": "心理学実験の交絡を防ぐ新手法「Confounds Protocols」の提案",
+    "authors": [
+      "Daniel Banki",
+      "Uri Simonsohn"
+    ],
+    "venue": "Psychological Science",
+    "published": "2026-12-22",
+    "topic": "Psychology Research and Bibliometrics",
+    "summary_ja": "予期せぬ交絡要因を防ぐため、心理学実験において参加者の説明をデフォルトで収集・分析する新手法「Confounds Protocols」を提案した。既存の論争のある3つの研究をこの手法で追試したところ、交絡やメカニズムに関する新たな発見を得ることに成功した。ただし、本研究は特定の既存パラダイムの再分析に基づいたものであり、あらゆる実験デザインへの普遍的な適用可能性については今後の検証が必要である。",
+    "why_ja": "この知見は、心理学実験の妥当性を高め、研究結果の信頼性や再現性を向上させるための具体的な手順として役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-23"
+  },
+  {
+    "id": "W7253963863",
+    "doi": "https://doi.org/10.1177/09567976261511008",
+    "title_en": "Exploring Human and AI Emotional Support Through Reframing of Negative Situations",
+    "title_ja": "AIと人間の感情的サポート能力の比較：GPT-4は再評価で人間を上回るか",
+    "authors": [
+      "Alina Herderich",
+      "Joanna Z. Li",
+      "Praveen Nair",
+      "Anat Perry",
+      "Amit Goldenberg"
+    ],
+    "venue": "Psychological Science",
+    "published": "2026-12-22",
+    "topic": "Social Robot Interaction and HRI",
+    "summary_ja": "本研究は、ネガティブな状況の再解釈による感情調整において、大規模言語モデル（GPT-4）と訓練された人間が提供するサポートの効果や共感性を比較した。実験の結果、GPT-4は客観的評価者および受給者の双方から、人間よりも一貫して効果的で共感的であると評価された。ただし、参加者は英国または米国の成人ユーザーに限定されており、AIラベルの提示によって評価が変動する影響なども確認されている。",
+    "why_ja": "この知見は、人々がメンタルサポートや相談相手としてAIを活用する際の実用性や、人間とAIの役割分担を考える際に役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-23"
+  },
+  {
+    "id": "W7254010624",
+    "doi": "https://doi.org/10.1073/pnas.2624707123",
+    "title_en": "Assessing inhibition as a major cause of forgetting",
+    "title_ja": "長期記憶の忘却における「抑制メカニズム」の妥当性を検証",
+    "authors": [
+      "Anirudh Doppalapudi",
+      "Richard M. Shiffrin"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-22",
+    "topic": "Memory Processes and Influences",
+    "summary_ja": "先行研究で提唱された、不適切な記憶の想起抑制が忘却を引き起こすという説を、競合や文脈の影響を統制した実験で検証した。結果として抑制ではなく記憶の強化（エンハンスメント）が示され、抑制が忘却の主要な原因である可能性は低いことが分かった。本研究は特定の実験課題と手続きに基づいており、実際の複雑な日常記憶における忘却全般への一般化には限界がある。",
+    "why_ja": "この知見は、試験勉強や記憶の定着において、不完全な記憶の呼び出しが必ずしも忘却を生まないことを理解するのに役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-23"
+  },
+  {
     "id": "W4415772294",
     "doi": "https://doi.org/10.1038/s41562-026-02624-z",
     "title_en": "Task-optimized models of sensory uncertainty reproduce human confidence judgements",
