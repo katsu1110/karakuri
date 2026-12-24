@@ -6863,5 +6863,32 @@
     "confidence": "high",
     "drafted_at": "2026-12-23",
     "published_at": "2026-12-23"
+  },
+  {
+    "id": "W7127066585",
+    "doi": "https://doi.org/10.1073/pnas.2612026123",
+    "title_en": "A continuous cost–efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration",
+    "authors": [
+      "Kaining Peng",
+      "Zixiang Luo",
+      "Zhu Zhuo",
+      "Shengyuan Cai",
+      "Yinuo Zhang",
+      "Quanying Liu"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-23",
+    "topic": "Functional Brain Connectivity Studies",
+    "oa_status": "hybrid",
+    "abstract_en": "Flexible cognition requires the brain to balance efficient information transfer across distributed regions against communication cost, but how this balance is dynamically reconfigured as cognitive demand changes remains unclear. Here, we inferred whole-brain effective connectivity from fMRI within a framework that generates a family of data-consistent network solutions. This revealed a continuous cost–efficiency spectrum spanning distributed, high-efficiency regimes and localized, low-cost regimes. Resting-state effective connectivity lay near a knee of this spectrum and close to the best attainable cost–efficiency boundary, indicating an operating point with low cost and high efficiency while preserving additional communication properties that may be advantageous under complex functional demands. During cognitive tasks, brain networks shifted along the same spectrum toward higher-cost, higher-efficiency regimes, driven mainly by stronger between-network communication. In major depressive disorder, this task-evoked shift was attenuated, suggesting reduced access to efficient communication regimes under cognitive demand. Together, these findings identify a continuous cost–efficiency spectrum underlying large-scale brain communication and advance the study of brain cost–efficiency trade-offs from static descriptions of single networks to dynamic positioning and reconfiguration along a common spectrum.",
+    "title_ja": "脳のコストと効率のトレードオフは認知的負荷に応じて動的に変化する",
+    "summary_ja": "認知要求の変化に伴う脳全体の情報伝達の効率とコストのバランスがどのように再構築されるかを調べた。その結果、安静時は低コストかつ高効率な状態にあり、認知課題時にはネットワーク間の通信強化によって高コスト・高効率な領域へとシフトすることがわかった。ただし、本研究はfMRIデータに基づくものであり、大うつ病性障害における変化の傾向などについてはさらなる検証が必要である。",
+    "why_ja": "この知見は、人間の脳が状況に応じてどのようにエネルギーと効率のバランスを調整しているかを理解し、認知機能低下や精神疾患のメカニズム解明に役立つ。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-24",
+    "confidence": "high",
+    "drafted_at": "2026-12-24",
+    "published_at": "2026-12-24"
   }
 ]
