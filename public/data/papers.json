@@ -1,5 +1,24 @@
 [
   {
+    "id": "W7254293905",
+    "doi": "https://doi.org/10.1016/j.cognition.2026.106812",
+    "title_en": "Age-related changes in context-valence effects on learning and confidence",
+    "title_ja": "中立的なフィードバックの解釈が学習と自信に与える影響の年齢差",
+    "authors": [
+      "Jessica Vera Schaaf",
+      "Hilde M. Huizenga",
+      "Ingmar Visser",
+      "Marieke Jepma"
+    ],
+    "venue": "Cognition",
+    "published": "2026-12-24",
+    "topic": "Neural and Behavioral Psychology Studies",
+    "summary_ja": "本研究では、文脈の価値が学習やそのメカニズム、および自信に与える影響を、思春期と成人の比較を通じて調査した。計算モデリングと自信の分析の結果、中立的なフィードバックの解釈に関する問題が文脈効果を引き起こすことが示され、特に思春期の若者がその影響を強く受けることがわかった。ただし、本研究のサンプルは12〜14歳の思春期の子どもと18〜34歳の成人限定であり、統制された実験室環境で行われたため、日常の多様な状況一般にそのまま一般化できるかは慎重な検討が必要である。",
+    "why_ja": "この知見は、学校や職場などで曖昧な評価やフィードバックを与える際、特に若者に対してどのような伝え方をすべきかを考えるヒントに役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-25"
+  },
+  {
     "id": "W7127066585",
     "doi": "https://doi.org/10.1073/pnas.2612026123",
     "title_en": "A continuous cost–efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration",
