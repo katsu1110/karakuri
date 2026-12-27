@@ -6915,5 +6915,28 @@
     "confidence": "high",
     "drafted_at": "2026-12-25",
     "published_at": "2026-12-25"
+  },
+  {
+    "id": "W4310999947",
+    "doi": "https://doi.org/10.1093/pnasnexus/pgag437",
+    "title_en": "Population neuroscience 3.0: Bridging large-N and small-N paradigms in brain-wide association studies",
+    "authors": [
+      "Zi-Xuan Zhou",
+      "Xi‐Nian Zuo"
+    ],
+    "venue": "PNAS Nexus",
+    "published": "2026-12-26",
+    "topic": "Functional Brain Connectivity Studies",
+    "oa_status": "gold",
+    "abstract_en": "Recent advances and reflections on reproducible human neuroscience, especially brain-wide association studies (BWAS) leveraging large datasets, have led to divergent and sometimes opposing views on research practices and priorities. The debates span multiple dimensions, including large-N vs. small-N sampling, cross-sectional vs. longitudinal, observational vs. interventional/causal, population generalizability vs. individual specificity, data-driven vs. hypothesis-driven, prediction-oriented vs. explanation-oriented, and molecular/cellular vs. systems-level. Taken together, these tensions are not only about methodology, but also about how large-N population studies and small-N, mechanism-focused studies should relate to one another. Shifts along these axes have sharpened disagreements and added to fragmentation in an already heterogeneous field of cognitive neuroscience. Here, we sketch an integrative response grounded in population neuroscience, organized around a closed-loop “design–analysis–interpretation” research cycle that aims to build consensus while bridging these divides. Our central claim is that population neuroscience offers a distinctive population-level vantage point for identifying general patterns, characterizing inter-individual variabilities, and benchmarking intra-individual changes, thereby providing reference frameworks through which small-N, mechanism-focused studies can co-evolve with large-N population studies. Population neuroscience is not simply about providing larger N for BWAS; more fundamentally, it is about accumulating cross-scale priors and shared infrastructures for design, analysis, and interpretation across human neuroscience studies. In this sense, we outline a “third-generation” agenda for population neuroscience that shifts emphasis from amassing isolated associations to building reference frameworks for cumulative mechanistic and translational research.",
+    "title_ja": "脳画像研究のパラダイム統合：集団神経科学がもたらす第3世代の展望",
+    "summary_ja": "大規模データを用いた脳全体関連研究における方法論的な対立や分断の背景とその課題を検討した。大規模集団調査と少人数によるメカニズム研究を循環的に結びつける統合的なアプローチとして集団神経科学の枠組みを提案した。具体的な実証データではなく概念的な提言であるため、今後の実証研究を通じた検証が必要である。",
+    "why_ja": "この知見は、脳科学研究の成果を社会や臨床現場へ応用する際に、異なる研究アプローチを統合して信頼性の高い知見を得るための指針として役立つ。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-27",
+    "confidence": "high",
+    "drafted_at": "2026-12-27",
+    "published_at": "2026-12-27"
   }
 ]
