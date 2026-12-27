@@ -1,5 +1,22 @@
 [
   {
+    "id": "W4310999947",
+    "doi": "https://doi.org/10.1093/pnasnexus/pgag437",
+    "title_en": "Population neuroscience 3.0: Bridging large-N and small-N paradigms in brain-wide association studies",
+    "title_ja": "脳画像研究のパラダイム統合：集団神経科学がもたらす第3世代の展望",
+    "authors": [
+      "Zi-Xuan Zhou",
+      "Xi‐Nian Zuo"
+    ],
+    "venue": "PNAS Nexus",
+    "published": "2026-12-26",
+    "topic": "Functional Brain Connectivity Studies",
+    "summary_ja": "大規模データを用いた脳全体関連研究における方法論的な対立や分断の背景とその課題を検討した。大規模集団調査と少人数によるメカニズム研究を循環的に結びつける統合的なアプローチとして集団神経科学の枠組みを提案した。具体的な実証データではなく概念的な提言であるため、今後の実証研究を通じた検証が必要である。",
+    "why_ja": "この知見は、脳科学研究の成果を社会や臨床現場へ応用する際に、異なる研究アプローチを統合して信頼性の高い知見を得るための指針として役立つ。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-27"
+  },
+  {
     "id": "W7254293905",
     "doi": "https://doi.org/10.1016/j.cognition.2026.106812",
     "title_en": "Age-related changes in context-valence effects on learning and confidence",
