@@ -1,5 +1,24 @@
 [
   {
+    "id": "W7254798275",
+    "doi": "https://doi.org/10.1016/j.cognition.2026.106817",
+    "title_en": "Gaze spontaneously partitions visual space during non-spatial memory search",
+    "title_ja": "記憶を思い出すとき、なぜ視線は空間を分けるのか",
+    "authors": [
+      "Simone Viganò",
+      "Giulia Cristoforetti",
+      "Gaia Mizzon",
+      "Roberto Bottini"
+    ],
+    "venue": "Cognition",
+    "published": "2026-12-26",
+    "topic": "Memory Processes and Influences",
+    "summary_ja": "非空間的な記憶の検索時に、外部空間を探索するのと同様の注意機構が使われているかを調べた。暗闇での実験の結果、聴覚で学んだ単語を想起する際にも、異なる概念ごとに視線が空間の異なる領域へ自発的に向けられることがわかった。ただし、本研究は限られた実験室環境における特定の単語記憶を対象としたものであり、日常の多様な記憶検索全般にそのまま一般化できるかは慎重な検討が必要である。",
+    "why_ja": "この知見は、人間の視線の動きを手がかりにして、頭の中でどのような記憶の整理や検索が行われているかを推測する応用につながる。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-28"
+  },
+  {
     "id": "W4310999947",
     "doi": "https://doi.org/10.1093/pnasnexus/pgag437",
     "title_en": "Population neuroscience 3.0: Bridging large-N and small-N paradigms in brain-wide association studies",
