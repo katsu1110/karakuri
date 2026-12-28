@@ -6938,5 +6938,30 @@
     "confidence": "high",
     "drafted_at": "2026-12-27",
     "published_at": "2026-12-27"
+  },
+  {
+    "id": "W7254798275",
+    "doi": "https://doi.org/10.1016/j.cognition.2026.106817",
+    "title_en": "Gaze spontaneously partitions visual space during non-spatial memory search",
+    "authors": [
+      "Simone Viganò",
+      "Giulia Cristoforetti",
+      "Gaia Mizzon",
+      "Roberto Bottini"
+    ],
+    "venue": "Cognition",
+    "published": "2026-12-26",
+    "topic": "Memory Processes and Influences",
+    "oa_status": "hybrid",
+    "abstract_en": "Efficient retrieval requires locating the appropriate information in memory, yet how this internal search is directed remains largely unknown. We hypothesized that non-spatial memory search recruits the same attentional-orienting mechanisms used to explore the external physical space, but deployed internally. If this is the case, we reasoned, then we might observe a spontaneous orienting of gaze toward distinct portions of the visual space, when people retrieve different concepts from memory. Across three eye-tracking experiments performed in complete darkness, participants repeatedly recalled words while looking at an empty environment. Despite the absence of visual targets, and even when the memorized words had been learned exclusively through audition, participants spontaneously directed their gaze toward different portions of visual space when retrieving concepts belonging to two different word lists. This spatial partitioning i) allowed decoding of the attended set simply from gaze coordinates, ii) emerged at the moment when retrieval switched between the two groupings, and iii) reflected both episodic and semantic organization, with the former exerting the stronger influence. Moreover, individuals showing stronger partitioning retrieved more words overall, and retrieval errors (such as intruders from the opposite list) were accompanied by gaze shifts toward the region associated with the competing set. These findings suggest that internal memory search might recruit a spatial orienting mechanism analogous to that used during external visual search, potentially revealing eye movements as an overt behavioral signature of attentional movements through internal memory spaces.",
+    "title_ja": "記憶を思い出すとき、なぜ視線は空間を分けるのか",
+    "summary_ja": "非空間的な記憶の検索時に、外部空間を探索するのと同様の注意機構が使われているかを調べた。暗闇での実験の結果、聴覚で学んだ単語を想起する際にも、異なる概念ごとに視線が空間の異なる領域へ自発的に向けられることがわかった。ただし、本研究は限られた実験室環境における特定の単語記憶を対象としたものであり、日常の多様な記憶検索全般にそのまま一般化できるかは慎重な検討が必要である。",
+    "why_ja": "この知見は、人間の視線の動きを手がかりにして、頭の中でどのような記憶の整理や検索が行われているかを推測する応用につながる。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-28",
+    "confidence": "high",
+    "drafted_at": "2026-12-28",
+    "published_at": "2026-12-28"
   }
 ]
