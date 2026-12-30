@@ -1,5 +1,95 @@
 [
   {
+    "id": "W4409034334",
+    "doi": "https://doi.org/10.1073/pnas.2626954124",
+    "title_en": "Neural and behavioral catalysts of ongoing memory retrieval",
+    "title_ja": "記憶の呼び出しやすさを左右する脳のメカニズムを解明",
+    "authors": [
+      "Matthew T. Dougherty",
+      "Anuya Patil",
+      "Katherine D. Duncan"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-29",
+    "topic": "Memory Processes and Influences",
+    "summary_ja": "記憶の検索成功がどのように次の記憶の想起や脳活動に影響を与えるのかを調べた。その結果、過去の記憶を思い出す判断をした際には海馬での記憶の再活性化が高まり、ドパミン作動性神経核の活動がそれを部分的に仲介していることがわかった。本研究は脳の神経活動に基づく神経修飾状態と記憶アクセスの関係を示したものであり、対象者の詳細な属性や日常場面への直接的な一般化についてはさらなる検証が必要である。",
+    "why_ja": "この知見は、人間の記憶がなぜ瞬間ごとに変動するのかを理解し、学習効率や記憶の想起をサポートする環境づくりのヒントとして役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-30"
+  },
+  {
+    "id": "W7242720749",
+    "doi": "https://doi.org/10.1177/01461672261517463",
+    "title_en": "Why People Persist When They Should Stop: Effort as a Basis of Self-Worth",
+    "title_ja": "努力を自己価値の拠り所とすることが不適応な執着を生むメカニズム",
+    "authors": [
+      "Miki Toyama",
+      "Keigo Osamura"
+    ],
+    "venue": "Personality and Social Psychology Bulletin",
+    "published": "2026-12-29",
+    "topic": "Grit, Self-Efficacy, and Motivation",
+    "summary_ja": "努力の量によって自身の価値を評価する傾向が、なぜ不適応な固執を引き起こすのかを3つの研究（総計1,201名）で調べた。その結果、努力の喪失を恐れる心理は燃え尽きや休息時の罪悪感と関連し、努力による価値の獲得は解けない課題への過度な固執を予測することがわかった。ただし、調査は特定の文化圏や心理尺度に基づいているため、他文化や実際の重大な決断の場にどこまで一般化できるかは慎重な検証が必要である。",
+    "why_ja": "この知見は、仕事や学習で「やめ時がわからない」と悩む人が、自分の努力と自己価値を切り離すセルフケアの重要性を理解する際に役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-30"
+  },
+  {
+    "id": "W7255077828",
+    "doi": "https://doi.org/10.1177/01461672261516171",
+    "title_en": "Meaning in Life Derives From Social Identity: Experimental and Longitudinal Evidence",
+    "title_ja": "社会的アイデンティティが人生の意味と健康をもたらすメカニズム",
+    "authors": [
+      "Tegan Cruwys",
+      "Joanne A. Rathbone",
+      "Momo Su",
+      "S. Alexander Haslam"
+    ],
+    "venue": "Personality and Social Psychology Bulletin",
+    "published": "2026-12-29",
+    "topic": "Psychological Well-being and Life Satisfaction",
+    "summary_ja": "社会的アイデンティティが人生の意味の基盤となり、それが幸福感をもたらすかを縦断調査と実験によって調べました。その結果、社会的アイデンティティは人生の意味を因果的に高め、それが健康上の利益につながることが示されました。ただし、サンプルや文化的背景の偏りが結果に影響している可能性があり、すべての集団に同様に当てはまるかは今後の検証が必要です。",
+    "why_ja": "この知見は、コミュニティ参加やグループ所属感を高めることが、個人のメンタルヘルスや生きがいの向上に役立つ場面で活用できます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-30"
+  },
+  {
+    "id": "W7255081464",
+    "doi": "https://doi.org/10.1073/pnas.2627991124",
+    "title_en": "Proxy failure as an emergent property in complex causal systems",
+    "title_ja": "指標の最適化が本質を損なう「プロキシ失敗」のメカニズム",
+    "authors": [
+      "Paul Banse",
+      "Pietro Verzelli",
+      "Wolfram Barfuß",
+      "Oliver Braganza"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-29",
+    "topic": "Complex Systems and Decision Making",
+    "summary_ja": "複雑な因果ネットワークにおける指標の最適化がどのように目的から乖離していくのかを、分野横断的なモデルを用いて調べた。シミュレーションの結果、因果的な複雑さが増すにつれて指標と本来の目的の乖離が深刻化し、指標の最適化がかえって目的を損なう現象が内因的に生じることがわかった。本研究は抽象的なシミュレーションモデルに基づくものであり、実際の人間社会や特定の組織における具体的な因果関係については、さらなる実証的な検証が必要である。",
+    "why_ja": "この知見は、学校のテスト対策や企業のKPI設定など、あらゆる場面で「測定指標の追求が本来の目的を壊してしまう罠」を避けるための構造的な理解に役立ちます。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-30"
+  },
+  {
+    "id": "W7117142944",
+    "doi": "https://doi.org/10.1093/pnasnexus/pgag402",
+    "title_en": "Diverse visual experience promotes integrated and human-aligned face representations in deep neural networks",
+    "title_ja": "多様な顔の視覚経験がAIと人間の顔認識を統合する仕組み",
+    "authors": [
+      "Elaheh Akbari",
+      "Katharina Dobs"
+    ],
+    "venue": "PNAS Nexus",
+    "published": "2026-12-26",
+    "topic": "Face Recognition and Perception",
+    "summary_ja": "深層ニューラルネットワークを用いて、多様な顔の視覚経験が顔の表現をどのように再編成し異人種効果を軽減するのかを調べた。その結果、複数の顔グループで訓練されたモデルでは、共有された特徴表現に基づく統合的な組織化が進み、異群間の一般化が促進されることがわかった。ただし、本研究は計算モデルを用いた検証であり、人間の多様な認知プロセス全体を完全に再現しているわけではない。",
+    "why_ja": "この知見は、教育や多文化共生社会において、多様な人種やグループとの接触機会を増やすことが、顔の識別バイアスを軽減し相互理解を深めるために役立つことを示唆している。",
+    "guest_slug": null,
+    "reviewed_at": "2026-12-30"
+  },
+  {
     "id": "W7254798275",
     "doi": "https://doi.org/10.1016/j.cognition.2026.106817",
     "title_en": "Gaze spontaneously partitions visual space during non-spatial memory search",
