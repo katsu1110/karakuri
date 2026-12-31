@@ -7083,5 +7083,33 @@
     "confidence": "high",
     "drafted_at": "2026-12-30",
     "published_at": "2026-12-30"
+  },
+  {
+    "id": "W7137125744",
+    "doi": "https://doi.org/10.1073/pnas.2613739124",
+    "title_en": "Limb state accounts for differences between motor imagery and action in the motor cortex",
+    "authors": [
+      "Samantha N Johnson",
+      "Milan Rybář",
+      "Charles M. Greenspon",
+      "Dalton D. Moore",
+      "John E. Downey",
+      "Brian M Dekleva",
+      "Nicholas G. Hatsopoulos"
+    ],
+    "venue": "Proceedings of the National Academy of Sciences",
+    "published": "2026-12-30",
+    "topic": "EEG and Brain-Computer Interfaces",
+    "oa_status": "hybrid",
+    "abstract_en": "The motor cortex is involved not only in movement execution but also in motor imagery, a process leveraged by decoding algorithms for brain–computer interface (BCI) applications in individuals with severe motor impairments. Previous work has shown that population activity during execution and imagery occupies partially overlapping regions of neural state space while also engaging distinct subspaces unique to each motor state, suggesting that decoders trained in one condition may not generalize to the other. In this study, we directly test whether limb state can account for representational differences between action and motor imagery. We studied two individuals with incomplete spinal-cord injuries and partial residual proximal arm function performing a center-out reaching task in three conditions: motor imagery, active execution, and passive movement. We found that decoders trained on neural activity from motor imagery failed to generalize to either active or passive movements. In contrast, decoders trained on active or passive movement activity generalized reciprocally. Population analysis revealed distinct dynamics depending on limb state, which could explain this lack of generalization. This demonstrates that motor imagery engages motor cortical representations distinct from those recruited during actual movements, either actively or passively generated, and that the limb state representation contributes to those differences. These results provide important insights for BCI decoders, showing that BCI control is fundamentally different than native limb control.",
+    "title_ja": "運動イメージと実際の運動で脳活動が異なる理由を解明",
+    "summary_ja": "脊髄損傷のある2名を対象に、運動イメージと実際の動作（能動・受動）における運動野の神経活動の違いを調べた。その結果、受動運動のデコーダーは実際の運動へ汎用されたが、運動イメージのデコーダーはどちらの運動にも汎用されず、四肢の状態が表現の違いに寄与していることがわかった。ただし、本研究は2名の脊髄損傷者を対象とした限定的なサンプルに基づくものであり、より多様な集団での検証が必要である。",
+    "why_ja": "この知見は、重度障害者のためのブレイン・コンピュータ・インターフェース（BCI）の精度向上や、効果的なリハビリテーション手法の開発に役立つ。",
+    "guest_slug": null,
+    "status": "published",
+    "fetched_at": "2026-12-31",
+    "confidence": "high",
+    "drafted_at": "2026-12-31",
+    "published_at": "2026-12-31"
   }
 ]
